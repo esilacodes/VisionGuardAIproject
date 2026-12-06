@@ -18,6 +18,10 @@ User Accounts — register, login, change username and password, delete account
 
 ## Screenshots
 
+### Real-Time Human Detection & Restricted Zone Breach (YOLOv8)
+![Dashboard Human Detection](screenshots/09_dashboard_detection.png)
+![Live Feed Human Detection](screenshots/10_live_detection.png)
+
 ### Login & Sign Up
 ![Login Page](screenshots/01_login.png)
 ![Sign Up Page](screenshots/02_signup.png)
