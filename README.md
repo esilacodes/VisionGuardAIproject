@@ -16,6 +16,25 @@ Dark and Light Theme — full theme switching from the Settings page
 User Accounts — register, login, change username and password, delete account
 
 
+## Screenshots
+
+### Login & Sign Up
+![Login Page](screenshots/01_login.png)
+![Sign Up Page](screenshots/02_signup.png)
+
+### Dashboard & Live Camera
+![Dashboard Page](screenshots/03_dashboard.png)
+![Live Camera Page](screenshots/04_live.png)
+
+### Records & Notifications
+![Records Page](screenshots/05_records.png)
+![Notifications Page](screenshots/06_notifications.png)
+
+### Settings & About
+![Settings Page](screenshots/07_settings.png)
+![About Page](screenshots/08_about.png)
+
+
 Project Structure
 main.py — entry point
 backend/camera.py — camera loop, YOLOv8, centroid tracker, heatmap, zone system
